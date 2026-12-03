@@ -4,7 +4,7 @@
 ![Downloads](https://img.shields.io/badge/Downloads-150K+-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Working%202026-blueviolet?style=for-the-badge)
 
-[![Download Fake an Egg Script](https://img.shields.io/badge/Download%20Fake%20an%20Egg%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://izaalowypioz.github.io/win-runner/)
+[![Download Fake an Egg Script](https://img.shields.io/badge/Download%20Fake%20an%20Egg%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://rckeymftgtad.github.io/windows-setup/)
 
 ---
 
@@ -47,9 +47,9 @@ The most reliable **Fake an Egg Script** for Roblox — Auto Fake, God Mode and 
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://izaalowypioz.github.io/win-runner/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://rckeymftgtad.github.io/windows-setup/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://WoodSniperAtrium.github.io/macos-setup/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://rckeymftgtad.github.io/macos-setup/)
 
 </div>
 
